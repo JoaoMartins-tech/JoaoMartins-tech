@@ -16,7 +16,7 @@
 <br/>
 
 <a href="https://github.com/joao-martins?tab=repositories&sort=stargazers">
-  <img alt="Total Stars" title="Total de estrelas no GitHub" src="https://img.shields.io/github/stars/joao-martins?color=EA6113&style=for-the-badge&labelColor=8a3d0a&logo=github&logoColor=white"/>
+  <img alt="Total Stars" title="Total de estrelas no GitHub" src="https://img.shields.io/github/stars/JoaoMartins-tech?color=EA6113&style=for-the-badge&labelColor=8a3d0a&logo=github&logoColor=white"/>
 </a>
 <a href="https://github.com/joao-martins?tab=followers">
   <img alt="Followers" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/joao-martins?color=F88F22&labelColor=c9640f&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/>
