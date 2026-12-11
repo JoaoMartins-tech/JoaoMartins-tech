@@ -15,14 +15,14 @@
 
 <br/>
 
-<a href="https://github.com/joao-martins?tab=repositories&sort=stargazers">
+<a href="https://github.com/JoaoMartins-tech?tab=repositories&sort=stargazers">
   <img alt="Total Stars" title="Total de estrelas no GitHub" src="https://img.shields.io/github/stars/JoaoMartins-tech?color=EA6113&style=for-the-badge&labelColor=8a3d0a&logo=github&logoColor=white"/>
 </a>
-<a href="https://github.com/joao-martins?tab=followers">
-  <img alt="Followers" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/joao-martins?color=F88F22&labelColor=c9640f&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/>
+<a href="https://github.com/JoaoMartins-tech?tab=followers">
+  <img alt="Followers" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/JoaoMartins-tech?color=F88F22&labelColor=c9640f&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/>
 </a>
-<a href="https://komarev.com/ghpvc/?username=joao-martins">
-  <img alt="Profile Views" title="Visualizações do perfil" src="https://komarev.com/ghpvc/?username=joao-martins&color=EA6113&style=for-the-badge&label=VIEWS"/>
+<a href="https://komarev.com/ghpvc/?username=JoaoMartins-tech">
+  <img alt="Profile Views" title="Visualizações do perfil" src="https://komarev.com/ghpvc/?username=JoaoMartins-tech&color=EA6113&style=for-the-badge&label=VIEWS"/>
 </a>
 
 </div>
